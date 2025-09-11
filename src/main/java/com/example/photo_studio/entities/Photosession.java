@@ -3,7 +3,7 @@ package com.example.photo_studio.entities;
 import java.time.LocalDateTime;
 
 public class Photosession {
-    private int id;
+    private int id = 0;
     public Client client;
     public Photographer photographer;
     public LocalDateTime date;

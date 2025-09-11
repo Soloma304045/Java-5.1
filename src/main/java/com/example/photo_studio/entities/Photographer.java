@@ -1,7 +1,7 @@
 package com.example.photo_studio.entities;
 
 public class Photographer {
-    private int id;
+    private int id = 0;
     public String name;
     public String phone;
     public String email;
@@ -12,5 +12,9 @@ public class Photographer {
         this.phone = phone;
         this.email = email;
         this.expirience = expirience;
+    }
+
+    public int getExperience() {
+        return expirience;
     }
 }
