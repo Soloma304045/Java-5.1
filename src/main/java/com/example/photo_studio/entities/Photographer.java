@@ -7,14 +7,20 @@ public class Photographer {
     public String email;
     public int expirience;
 
-    public Photographer(String name, String phone, String email, int expirience) {
+    public Photographer(String name, int expirience) {
         this.name = name;
-        this.phone = phone;
-        this.email = email;
         this.expirience = expirience;
     }
 
     public int getExperience() {
         return expirience;
+    }
+
+    public void SetPhone(String phone) {
+        this.phone = phone;
+    }
+
+    public void SetEmail(String email) {
+        this.email = email;
     }
 }

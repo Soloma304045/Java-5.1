@@ -10,11 +10,20 @@ public class Photosession {
     public String location;
     public double price;
 
-    public Photosession(Client client, Photographer photographer, LocalDateTime date, String location, double price) {
+    public Photosession(Client client, Photographer photographer) {
         this.client = client;
         this.photographer = photographer;
+    }
+
+    public void SetDate(LocalDateTime date) {
         this.date = date;
+    }
+
+    public void SetLocation(String location) {
         this.location = location;
+    }
+
+    public void SetPrice(double price) {
         this.price = price;
     }
 }
