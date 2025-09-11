@@ -5,10 +5,12 @@ public class Photographer {
     public String name;
     public String phone;
     public String email;
+    public int expirience;
 
-    public Photographer(String name, String phone, String email) {
+    public Photographer(String name, String phone, String email, int expirience) {
         this.name = name;
         this.phone = phone;
         this.email = email;
+        this.expirience = expirience;
     }
 }
