@@ -1,7 +1,7 @@
 package com.example.photo_studio.entities;
 
 public class Photographer {
-    private int id = 0;
+    public int id = 0;
     public String name;
     public String phone;
     public String email;

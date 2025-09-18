@@ -1,7 +1,7 @@
 package com.example.photo_studio.entities;
 
 public class Client {
-    private int id = 0;
+    public int id = 0;
     public String name;
     public String phone;
     public String email;
@@ -15,6 +15,6 @@ public class Client {
     }
 
     public void SetEmail(String email) {
-        this.enail = email;
+        this.email = email;
     }
 }

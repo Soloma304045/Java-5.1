@@ -1,0 +1,9 @@
+com\example\photo_studio\repositories\Repository.class
+com\example\photo_studio\repositories\PhotosessionRepository.class
+com\example\photo_studio\entities\Photographer.class
+com\example\photo_studio\console\main.class
+com\example\photo_studio\entities\Photosession.class
+com\example\photo_studio\services\RepositoryManager.class
+com\example\photo_studio\repositories\PhotographerRepository.class
+com\example\photo_studio\entities\Client.class
+com\example\photo_studio\repositories\ClientRepository.class

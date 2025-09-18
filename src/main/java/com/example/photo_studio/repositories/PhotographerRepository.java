@@ -5,12 +5,12 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class PhotographerRepository implements Repository<Photographer> {
-    private List<Photograph> photographers = new ArrayList<>();
+    private List<Photographer> photographers = new ArrayList<>();
     private int nextId = 1;
 
     public void Add(Photographer photographer) {
-        photographer.id(nextId++);
-        photographers.Add(photographer);
+        photographer.id = nextId++;
+        photographers.add(photographer);
     }
 
     public Photographer Get(int id) {

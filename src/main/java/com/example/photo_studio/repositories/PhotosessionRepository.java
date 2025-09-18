@@ -9,8 +9,8 @@ public class PhotosessionRepository implements Repository<Photosession> {
     private int nextId = 1;
 
     public void Add(Photosession photosession) {
-        photosession.id(nextId++);
-        photosessions.Add(photosession);
+        photosession.id = nextId++;
+        photosessions.add(photosession);
     }
 
     public Photosession Get(int id) {

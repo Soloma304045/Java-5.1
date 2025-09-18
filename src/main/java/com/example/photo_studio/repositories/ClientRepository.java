@@ -12,7 +12,7 @@ public class ClientRepository implements Repository<Client> {
 
     public void Add(Client client) {
         client.id = nextId++;
-        clients.Add(client);
+        clients.add(client);
     }
 
     public Client Get(int id) {
