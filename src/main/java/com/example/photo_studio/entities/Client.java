@@ -6,9 +6,15 @@ public class Client {
     public String phone;
     public String email;
 
-    public Client(String name, String phone, String email) {
+    public Client(String name) {
         this.name = name;
+    }
+
+    public void SetPhone(String phone) {
         this.phone = phone;
-        this.email = email;
+    }
+
+    public void SetEmail(String email) {
+        this.enail = email;
     }
 }
